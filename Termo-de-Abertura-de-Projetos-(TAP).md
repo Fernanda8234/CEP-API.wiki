@@ -53,8 +53,9 @@ Patrocinadores: Fernando Leonid / Yuri Komuta
 |A BrasilAPI estará disponível e funcionando durante o desenvolvimento | O projeto não terá banco de dados, os dados vêm apenas da API|
 
 ## Entregáveis
-Campos de formulário funcionais
-Integração com BrasilAPI
+GET
+   Campos de formulário funcionais
+   Integração com BrasilAPI
 
 ## Marcos
 | Marco | Previsão | Descrição |
