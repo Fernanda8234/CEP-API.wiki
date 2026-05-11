@@ -54,8 +54,10 @@ Patrocinadores: Fernando Leonid / Yuri Komuta
 
 ## Entregáveis
 GET
-   Campos de formulário funcionais
-   Integração com BrasilAPI
+
+    Campos de formulário funcionais
+
+    Integração com BrasilAPI
 
 ## Marcos
 | Marco | Previsão | Descrição |
