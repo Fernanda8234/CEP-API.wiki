@@ -1,7 +1,7 @@
 ## Simulador de busca de CEP
 
 |Versão|Data|Autor|Nota de Revisão|
-|---|---|---|---|
+|------|----|-----|---------------|
 |1.0|11/05/2026|Fernanda|Criação da TAP|
 
 ## Objetivos do Projeto
@@ -43,7 +43,7 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 ## Equipe do Projeto
 
 |Equipe|Responsabilidade|Nível de Autoridade|
-|---|---|---|
+|------|----------------|-------------------|
 |Fernanda Mota|Alta|Alta|
 
 ## Gerente do Projeto:
@@ -55,13 +55,23 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 Campos funcionais
 
 ## Marcos
-|||
-|---|---|
+|Marcos|Previsão|
+|------|--------|
 |||
 
 ## Riscos
-Quebras no código
-CEP não encontrado na API Brasil
+Aqui está o complemento da seção **Riscos** para o projeto de busca de CEP, mantendo a simplicidade:
+
+---
+
+## Riscos
+
+| Risco | Descrição | Impacto |
+|-------|-----------|---------|
+| **Quebras no código** | Erros de sintaxe, lógica ou integração podem interromper a funcionalidade | Alto |
+| **CEP não encontrado na API Brasil** | A API pública pode retornar vazio ou erro 404 para CEPs válidos, mas não cadastrados na base | Médio |
+| **API fora do ar** | Indisponibilidade da API externa (BrasilAPI) | Alto |
+
 
 ## Fluxo de Caixa do Projeto
 Sem Caixa
