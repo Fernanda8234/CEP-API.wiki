@@ -45,7 +45,7 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 |Fernanda Mota|Alta|Alta|
 
 ## Gerente do Projeto:
-### Patrocinadores: Fernando Leonid / Yuri Komuta
+Patrocinadores: Fernando Leonid / Yuri Komuta
 
 ## Premissas e Restrições 
 | Premissas | Restrições |
