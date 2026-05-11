@@ -18,7 +18,7 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 
     Melhorar a experiência do usuário ao evitar que ele preencha manualmente rua, bairro, cidade e UF.
 
-### Requisitos do produto (básicos)
+### Requisitos
 
     Campo para digitar o CEP com formatação automática (XXXXX-XXX)
 
