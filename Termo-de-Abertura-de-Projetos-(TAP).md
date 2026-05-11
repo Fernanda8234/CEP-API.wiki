@@ -45,24 +45,20 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 |Fernanda Mota|Alta|Alta|
 
 ## Gerente do Projeto:
-** Patrocinadores: ** Fernando Leonid / Yuri Komuta
+### Patrocinadores: Fernando Leonid / Yuri Komuta
 
-## Premissas e Restrições
+| Premissas | Restrições |
+|-----------|------------|
+|A BrasilAPI estará disponível e funcionando durante o desenvolvimento | O projeto não terá banco de dados, os dados vêm apenas da API|
 
 ## Entregáveis
 Campos funcionais
 
-## Marcos
 | Marco | Previsão | Descrição |
 |-------|----------|-----------|
 Implementação da API com JavaScript no HTML com inputs | Dia 1 | Criar  os campos de formulário (CEP, rua, bairro, cidade, UF, número) e integrar a API BrasilAPI para buscar e preencher os endereços  automaticamente|
 Configuração do CSS | Dia 2 | Aplicar estilos visuais: layout responsivo, cores, fontes, botões, espaçamentos, feedback de loading e mensagens de erro|
 Testes e correções | Dia 3 | Testar  com diferentes tipos de CEP: válido (ex: 01001000), inválido (ex:  00000000), não encontrado (ex: 99999999) e simular falha de API. Corrigir eventuais quebras no código|
-
-## Riscos
-Aqui está o complemento da seção **Riscos** para o projeto de busca de CEP, mantendo a simplicidade:
-
----
 
 ## Riscos
 
