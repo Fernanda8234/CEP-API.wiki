@@ -52,7 +52,8 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 |A BrasilAPI estará disponível e funcionando durante o desenvolvimento | O projeto não terá banco de dados, os dados vêm apenas da API|
 
 ## Entregáveis
-Campos funcionais
+Campos de formulário funcionais
+Integração com BrasilAPI
 
 | Marco | Previsão | Descrição |
 |-------|----------|-----------|
