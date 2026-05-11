@@ -1,7 +1,7 @@
 ## Simulador de busca de CEP
 
-|Versão|Data|Autor|Nota de Revisão|
-|------|----|-----|---------------|
+| Versão | Data | Autor | Nota de Revisão |
+|--------|------|-------|-----------------|
 |1.0|11/05/2026|Fernanda|Criação da TAP|
 
 ## Objetivos do Projeto
@@ -18,8 +18,6 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 
     Melhorar a experiência do usuário ao evitar que ele preencha manualmente rua, bairro, cidade e UF.
 
-    Reduzir custos operacionais com entregas erradas devido a CEPs incorretos ou incompletos.
-
 ### Requisitos do produto (básicos)
 
     Campo para digitar o CEP com formatação automática (XXXXX-XXX)
@@ -28,7 +26,7 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 
     Preenchimento automático dos campos:
 
-        Logradouro
+        Rua
 
         Bairro
 
@@ -42,7 +40,7 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 
 ## Equipe do Projeto
 
-|Equipe|Responsabilidade|Nível de Autoridade|
+| Equipe | Responsabilidade | Nível de Autoridade |
 |------|----------------|-------------------|
 |Fernanda Mota|Alta|Alta|
 
@@ -55,9 +53,11 @@ Desenvolver uma aplicação para preencher endereços de forma automática após
 Campos funcionais
 
 ## Marcos
-|Marcos|Previsão|
-|------|--------|
-|||
+| Marco | Previsão | Descrição |
+|-------|----------|-----------|
+Implementação da API com JavaScript no HTML com inputs | Dia 1 | Criar  os campos de formulário (CEP, rua, bairro, cidade, UF, número) e integrar a API BrasilAPI para buscar e preencher os endereços  automaticamente|
+Configuração do CSS | Dia 2 | Aplicar estilos visuais: layout responsivo, cores, fontes, botões, espaçamentos, feedback de loading e mensagens de erro|
+Testes e correções | Dia 3 | Testar  com diferentes tipos de CEP: válido (ex: 01001000), inválido (ex:  00000000), não encontrado (ex: 99999999) e simular falha de API. Corrigir eventuais quebras no código|
 
 ## Riscos
 Aqui está o complemento da seção **Riscos** para o projeto de busca de CEP, mantendo a simplicidade:
