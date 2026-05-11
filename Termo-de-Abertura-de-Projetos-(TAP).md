@@ -56,6 +56,7 @@ Patrocinadores: Fernando Leonid / Yuri Komuta
 Campos de formulário funcionais
 Integração com BrasilAPI
 
+## Marcos
 | Marco | Previsão | Descrição |
 |-------|----------|-----------|
 Implementação da API com JavaScript no HTML com inputs | Dia 1 | Criar  os campos de formulário (CEP, rua, bairro, cidade, UF, número) e integrar a API BrasilAPI para buscar e preencher os endereços  automaticamente|
